@@ -27,7 +27,7 @@
 <style>
   :root{
     --ink:#09090A; --ink-2:#121214; --ink-3:#17171A;
-    --paper:#F4F1EC; --dim:#A8A39C; --faint:#6C6862;
+    --paper:#F4F1EC; --dim:#A8A39C; --faint:#827E79;
     --red:#C8102E; --red-lift:#FF3D5E; --rule:#2A2A2E;
     --serif:"Fraunces",Georgia,serif;
     --impact:"Anton",Impact,sans-serif;
@@ -58,7 +58,7 @@
   /* ---------- light theme ---------- */
   :root[data-theme="light"]{
     --ink:#F5F2EC; --ink-2:#EBE6DD; --ink-3:#E3DDD2;
-    --paper:#14131A; --dim:#524D47; --faint:#86807A;
+    --paper:#14131A; --dim:#524D47; --faint:#696560;
     --red:#B50E29; --red-lift:#8F0A20; --rule:#D9D3C8;
     color-scheme:light;
   }
@@ -72,6 +72,12 @@
   :root[data-theme="light"] .cap-card .n,
   :root[data-theme="light"] .marquee-track span.o{-webkit-text-stroke-color:var(--red);
     text-stroke-color:var(--red)}
+  /* outlined type needs a touch more weight on cream than it does on black */
+  :root[data-theme="light"] .hero h1 .l2{-webkit-text-stroke-width:1.7px;text-stroke-width:1.7px}
+  :root[data-theme="light"] .marquee-track span.o{-webkit-text-stroke-width:1.25px;
+    text-stroke-width:1.25px}
+  :root[data-theme="light"] .num,
+  :root[data-theme="light"] .cap-card .n{-webkit-text-stroke-width:1.4px;text-stroke-width:1.4px}
   :root[data-theme="light"] .statement .big em{color:#2B0309}
   :root[data-theme="light"] .statement .by{color:rgba(255,255,255,.95)}
   :root[data-theme="light"] .wip-card{border-color:#C9B5B9;background:rgba(181,14,41,.045)}
@@ -112,7 +118,10 @@
   .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;
     padding-block:13px}
   .bar .nm{font-family:var(--impact);font-size:.95rem;letter-spacing:.07em;
-    text-transform:uppercase;white-space:nowrap}
+    text-transform:uppercase;white-space:nowrap;text-decoration:none;color:var(--paper);
+    transition:color .2s}
+  .bar .nm:hover{color:var(--red-lift)}
+  .bar .nm:focus-visible{outline:2px solid var(--red);outline-offset:3px}
   .bar .right{display:flex;align-items:center;gap:clamp(12px,2vw,24px)}
   .bar nav{display:flex;gap:clamp(12px,2.2vw,28px);font-size:.73rem;letter-spacing:.14em;
     text-transform:uppercase;color:var(--dim);font-weight:500}
@@ -357,7 +366,7 @@ document.documentElement.setAttribute('data-theme',t);})();
 
 <div class="bar">
   <div class="wrap">
-    <div class="nm">Preety Asha Induar</div>
+    <a class="nm" href="/" aria-label="Preety Asha Induar — home">Preety Asha Induar</a>
     <div class="right">
       <nav>
         <a href="#work">Work</a><a href="#progress">In progress</a><a href="#writing">Writing</a><a href="#what">What I do</a>
