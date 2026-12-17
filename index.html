@@ -139,7 +139,7 @@
   .menu-btn[aria-expanded="true"] .bars{display:none}
 
   #menu{display:none}
-  @media(max-width:780px){
+  @media(max-width:940px){
     .bar nav{display:none}
     .menu-btn{display:inline-flex}
     #menu.open{display:block;border-top:1px solid var(--rule);background:var(--ink)}
@@ -321,15 +321,25 @@
   .cap-card:hover .chips span{border-color:#3C3C42;color:var(--paper)}
 
   /* ---------- process ---------- */
-  .two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);
-    gap:clamp(26px,5vw,70px);align-items:start}
-  @media(max-width:780px){.two{grid-template-columns:1fr;gap:28px}}
-  .steps{display:grid;gap:18px;counter-reset:s}
-  .step{display:flex;gap:16px;align-items:flex-start}
+  .about-top{display:grid;grid-template-columns:300px minmax(0,1fr);
+    gap:clamp(26px,4.6vw,62px);align-items:start}
+  @media(max-width:780px){
+    .about-top{grid-template-columns:1fr;gap:26px}
+    .about-top figure{max-width:300px}
+  }
+  .portrait{display:block;border:1px solid var(--rule);background:#000;overflow:hidden}
+  .portrait img{width:100%;height:auto;display:block}
+  .about-lead{font-family:var(--serif);font-style:italic;font-weight:300;
+    font-size:clamp(1.22rem,2.4vw,1.7rem);line-height:1.34;margin-bottom:22px;color:var(--paper)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2.2vw,28px);
+    counter-reset:s;margin-top:clamp(36px,5vw,58px)}
+  @media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.steps{grid-template-columns:1fr}}
+  .step{padding-top:15px;border-top:1px solid var(--rule)}
   .step::before{counter-increment:s;content:counter(s,decimal-leading-zero);
-    font-family:var(--impact);font-size:.95rem;color:var(--red);flex:none;padding-top:3px}
-  .step p{margin:0;color:var(--dim);font-size:.95rem}
-  .step p b{color:var(--paper);font-weight:500}
+    display:block;font-family:var(--impact);font-size:.92rem;color:var(--red);margin-bottom:10px}
+  .step p{margin:0;color:var(--dim);font-size:.9rem;line-height:1.58}
+  .step p b{color:var(--paper);font-weight:500;display:block;margin-bottom:5px}
 
   /* ---------- experience ---------- */
   .job{padding-block:26px;border-top:1px solid var(--rule)}
@@ -370,7 +380,7 @@ document.documentElement.setAttribute('data-theme',t);})();
     <div class="right">
       <nav>
         <a href="#work">Work</a><a href="#progress">In progress</a><a href="#writing">Writing</a><a href="#what">What I do</a>
-        <a href="#experience">Experience</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
       </nav>
       <button class="menu-btn" id="menubtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
         <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
@@ -386,7 +396,7 @@ document.documentElement.setAttribute('data-theme',t);})();
     <div class="wrap">
       <nav>
         <a href="#work">Work</a><a href="#progress">In progress</a><a href="#writing">Writing</a>
-        <a href="#what">What I do</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+        <a href="#what">What I do</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
       </nav>
     </div>
   </div>
@@ -641,27 +651,29 @@ document.documentElement.setAttribute('data-theme',t);})();
   </div>
 </section>
 
-<section class="wrap">
-  <div class="sechead rv"><h2>How I work</h2><div class="eyebrow dim">In my own words</div></div>
-  <div class="two">
-    <div class="rv">
-      <p class="lede">Good content starts with good observation, carried by good research and a
-        lot more imagination. And a hint of fun can go into any kind of content to make it
+<section id="about" class="wrap">
+  <div class="sechead rv"><h2>About</h2><div class="eyebrow dim">In my own words</div></div>
+  <div class="about-top">
+    <figure class="rv">
+      <div class="portrait zoom"><img src="assets/preety.jpg" alt="Portrait of Preety Asha Induar" loading="lazy"></div>
+    </figure>
+    <div class="rv d1">
+      <p class="about-lead">A girl who loves fashion, food, good movies and imagining anything
+        and everything turning into poetry.</p>
+      <p class="lede muted">Good content starts with good observation, carried by good research
+        and a lot more imagination. And a hint of fun can go into any kind of content to make it
         absolute cinema.</p>
-      <p class="muted">I’m a storyteller with a hint of poetry. A little observation and a little
-        imagination does the thing — concepts, creative territories, event identities, audience
-        engagement ideas, scripts and narratives.</p>
     </div>
-    <div class="steps rv d1">
-      <div class="step"><p><b>Question the brief itself.</b> What are we communicating, why are
-        we communicating it, and who are we communicating it to?</p></div>
-      <div class="step"><p><b>Research the audience.</b> Always the second step, and the one
-        that decides whether the idea lands or just sounds good in the room.</p></div>
-      <div class="step"><p><b>Research the competition on the same platform.</b> That’s what
-        gives you the strong hand.</p></div>
-      <div class="step"><p><b>Then imagine.</b> The observation and the research are what make
-        the imagination worth trusting.</p></div>
-    </div>
+  </div>
+  <div class="steps rv">
+    <div class="step"><p><b>Question the brief.</b> What are we communicating, why are we
+      communicating it, and who are we communicating it to?</p></div>
+    <div class="step"><p><b>Research the audience.</b> Always the second step, and the one that
+      decides whether the idea lands or just sounds good in the room.</p></div>
+    <div class="step"><p><b>Research the competition.</b> On the same platform. That’s what
+      gives you the strong hand.</p></div>
+    <div class="step"><p><b>Then imagine.</b> The observation and the research are what make the
+      imagination worth trusting.</p></div>
   </div>
 </section>
 
@@ -753,7 +765,7 @@ document.documentElement.setAttribute('data-theme',t);})();
   document.addEventListener('keydown', function(e){ if(e.key==='Escape') setMenu(false); });
   /* if the viewport grows past the breakpoint, drop the panel */
   if (window.matchMedia) {
-    var mq = window.matchMedia('(min-width:781px)');
+    var mq = window.matchMedia('(min-width:941px)');
     (mq.addEventListener ? mq.addEventListener.bind(mq,'change') : mq.addListener.bind(mq))(function(){ setMenu(false); });
   }
 })();
