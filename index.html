@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preety Asha Induar</title>
+<meta name="description" content="Concepts, creative territories, event identities, audience engagement ideas, scripts and narratives. Bengaluru.">
+<link rel="canonical" href="https://preetyasha.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#09090A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Preety Asha Induar">
+<meta property="og:url" content="https://preetyasha.github.io/">
+<meta property="og:title" content="Preety Asha Induar — Storyteller with a hint of poetry">
+<meta property="og:description" content="Concepts, creative territories, event identities, audience engagement ideas, scripts and narratives. Bengaluru.">
+<meta property="og:image" content="https://preetyasha.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Storyteller with a hint of poetry — Preety Asha Induar">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Preety Asha Induar — Storyteller with a hint of poetry">
+<meta name="twitter:description" content="Concepts, creative territories, event identities, audience engagement ideas, scripts and narratives. Bengaluru.">
+<meta name="twitter:image" content="https://preetyasha.github.io/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#09090A; --ink-2:#121214; --ink-3:#17171A;
+    --paper:#F4F1EC; --dim:#A8A39C; --faint:#6C6862;
+    --red:#C8102E; --red-lift:#FF3D5E; --rule:#2A2A2E;
+    --serif:"Fraunces",Georgia,serif;
+    --impact:"Anton",Impact,sans-serif;
+    --sans:"Inter",system-ui,-apple-system,sans-serif;
+    --gutter:clamp(20px,5vw,80px);
+    --maxw:1120px;
+    color-scheme:dark;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);
+    font-weight:300;font-size:clamp(15px,1.02vw,17px);line-height:1.68;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding-inline:var(--gutter)}
+  a{color:inherit} img{max-width:100%;display:block}
+
+  h1,h2,h3{margin:0;line-height:1.05;font-weight:400}
+  h2{font-family:var(--impact);font-size:clamp(2rem,5.2vw,3.6rem);letter-spacing:.005em;
+    text-transform:uppercase;line-height:.98}
+  h3{font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,1.95rem);letter-spacing:-.01em}
+  p{margin:0 0 1.1em}
+  .lede{font-size:clamp(1.05rem,1.55vw,1.26rem);line-height:1.6}
+  .muted{color:var(--dim)}
+  .eyebrow{font-size:.67rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500;
+    color:var(--red-lift)}
+  .eyebrow.dim{color:var(--faint)}
+
+  /* ---------- light theme ---------- */
+  :root[data-theme="light"]{
+    --ink:#F5F2EC; --ink-2:#EBE6DD; --ink-3:#E3DDD2;
+    --paper:#14131A; --dim:#524D47; --faint:#86807A;
+    --red:#B50E29; --red-lift:#8F0A20; --rule:#D9D3C8;
+    color-scheme:light;
+  }
+  :root[data-theme="light"] .bar{background:rgba(245,242,236,.86)}
+  /* slides are photographs of dark pages — frame them so they read as plates */
+  :root[data-theme="light"] .shot{border-color:rgba(20,19,26,.14);
+    box-shadow:0 3px 18px rgba(20,19,26,.13)}
+  :root[data-theme="light"] .shot:hover{border-color:var(--red)}
+  :root[data-theme="light"] .hero h1 .l2,
+  :root[data-theme="light"] .num,
+  :root[data-theme="light"] .cap-card .n,
+  :root[data-theme="light"] .marquee-track span.o{-webkit-text-stroke-color:var(--red);
+    text-stroke-color:var(--red)}
+  :root[data-theme="light"] .statement .big em{color:#2B0309}
+  :root[data-theme="light"] .statement .by{color:rgba(255,255,255,.95)}
+  :root[data-theme="light"] .wip-card{border-color:#C9B5B9;background:rgba(181,14,41,.045)}
+  :root[data-theme="light"] .shift-col.now{
+    background:linear-gradient(180deg,rgba(181,14,41,.09),transparent)}
+  :root[data-theme="light"] .cap-card:hover .chips span{border-color:#BDB6AA}
+  :root[data-theme="light"] .sample:hover{border-color:#BDB6AA}
+
+  /* ---------- theme toggle ---------- */
+  .tt{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;
+    border:1px solid var(--rule);background:transparent;color:var(--paper);cursor:pointer;
+    border-radius:50%;flex:none;transition:border-color .2s,color .2s;padding:0}
+  .tt:hover{border-color:var(--red);color:var(--red-lift)}
+  .tt:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+  .tt svg{width:16px;height:16px;display:block}
+  .tt .moon{display:none}
+  :root[data-theme="light"] .tt .sun{display:none}
+  :root[data-theme="light"] .tt .moon{display:block}
+
+  /* ---------- reveal + zoom ---------- */
+  .rv{opacity:0;transform:translateY(26px);
+    transition:opacity .85s cubic-bezier(.22,.8,.3,1),transform .85s cubic-bezier(.22,.8,.3,1)}
+  .rv.in{opacity:1;transform:none}
+  .rv.d1{transition-delay:.08s} .rv.d2{transition-delay:.16s} .rv.d3{transition-delay:.24s}
+  .zoom{overflow:hidden}
+  .zoom img{will-change:transform;transform:scale(1);transform-origin:center center;
+    transition:transform .12s linear}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .rv{opacity:1!important;transform:none!important;transition:none}
+    .zoom img{transform:none!important}
+    .marquee-track{animation:none!important}
+  }
+
+  /* ---------- bar ---------- */
+  .bar{position:sticky;top:0;z-index:60;background:rgba(9,9,10,.82);
+    backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
+  .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding-block:13px}
+  .bar .nm{font-family:var(--impact);font-size:.95rem;letter-spacing:.07em;
+    text-transform:uppercase;white-space:nowrap}
+  .bar .right{display:flex;align-items:center;gap:clamp(12px,2vw,24px)}
+  .bar nav{display:flex;gap:clamp(12px,2.2vw,28px);font-size:.73rem;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--dim);font-weight:500}
+  .bar nav a{text-decoration:none;transition:color .2s}
+  .bar nav a:hover{color:var(--red-lift)}
+  /* menu button: phones and small tablets only */
+  .menu-btn{display:none;align-items:center;justify-content:center;width:40px;height:40px;
+    border:1px solid var(--rule);background:transparent;color:var(--paper);cursor:pointer;
+    border-radius:50%;flex:none;padding:0;transition:border-color .2s,color .2s}
+  .menu-btn:hover{border-color:var(--red);color:var(--red-lift)}
+  .menu-btn:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+  .menu-btn svg{width:17px;height:17px;display:block}
+  .menu-btn .x{display:none}
+  .menu-btn[aria-expanded="true"] .x{display:block}
+  .menu-btn[aria-expanded="true"] .bars{display:none}
+
+  #menu{display:none}
+  @media(max-width:780px){
+    .bar nav{display:none}
+    .menu-btn{display:inline-flex}
+    #menu.open{display:block;border-top:1px solid var(--rule);background:var(--ink)}
+    #menu nav{display:flex;flex-direction:column;padding-block:6px}
+    #menu nav a{display:block;padding:14px 0;font-size:.82rem;letter-spacing:.15em;
+      text-transform:uppercase;color:var(--paper);text-decoration:none;
+      border-bottom:1px solid var(--rule);font-weight:500}
+    #menu nav a:last-child{border-bottom:0}
+    #menu nav a:active{color:var(--red-lift)}
+  }
+  /* finger-sized targets on touch devices */
+  @media(pointer:coarse){
+    .tt,.menu-btn{width:44px;height:44px}
+    .meta a,.cta a{padding-block:6px}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{padding-block:clamp(64px,12vw,130px) clamp(34px,5vw,58px)}
+  .hero h1{font-family:var(--impact);font-size:clamp(3rem,12.5vw,9rem);line-height:.86;
+    text-transform:uppercase;letter-spacing:-.012em}
+  .hero h1 .l2{display:block;color:transparent;-webkit-text-stroke:1.4px var(--red);
+    text-stroke:1.4px var(--red)}
+  .poetic{margin-top:clamp(22px,3vw,34px);font-family:var(--serif);font-style:italic;
+    font-weight:300;font-size:clamp(1.3rem,3.1vw,2.1rem);line-height:1.26;max-width:17ch;
+    color:var(--paper)}
+  .poetic b{font-style:normal;font-weight:400;color:var(--red-lift)}
+  .hero .sub{margin-top:22px;max-width:54ch;color:var(--dim)}
+  .meta{margin-top:32px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;
+    font-size:.86rem}
+  .meta a{color:var(--paper);text-decoration:none;border-bottom:1px solid var(--red);
+    padding-bottom:2px;transition:color .2s}
+  .meta a:hover{color:var(--red-lift)}
+  .meta span{color:var(--faint)}
+
+  /* ---------- marquee ---------- */
+  .marquee{border-block:1px solid var(--rule);overflow:hidden;padding-block:16px;
+    background:var(--ink-2)}
+  .marquee-track{display:flex;width:max-content;animation:slide 34s linear infinite}
+  .marquee-track span{font-family:var(--impact);font-size:clamp(1.1rem,2.3vw,1.7rem);
+    text-transform:uppercase;letter-spacing:.03em;padding-inline:clamp(14px,2vw,26px);
+    white-space:nowrap;color:var(--paper)}
+  .marquee-track span.o{color:transparent;-webkit-text-stroke:1px var(--red-lift);
+    text-stroke:1px var(--red-lift)}
+  .marquee-track i{color:var(--red);font-style:normal;align-self:center;font-size:.8rem}
+  @keyframes slide{to{transform:translateX(-50%)}}
+
+  /* ---------- sections ---------- */
+  section{padding-block:clamp(52px,7.5vw,96px)}
+  .sechead{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;
+    margin-bottom:clamp(30px,4vw,54px);padding-bottom:16px;border-bottom:1px solid var(--rule)}
+  .sechead h2{flex:1;min-width:0}
+
+  /* ---------- cases ---------- */
+  .case{padding-block:clamp(42px,6vw,76px);border-top:1px solid var(--rule)}
+  .case:first-of-type{border-top:0;padding-top:0}
+  .case-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:clamp(24px,4vw,56px);align-items:start}
+  @media(max-width:780px){.case-top{grid-template-columns:1fr;gap:22px}}
+  .cases{counter-reset:case}
+  .num{font-family:var(--impact);font-size:2.4rem;color:transparent;
+    -webkit-text-stroke:1.2px var(--red);text-stroke:1.2px var(--red);line-height:1}
+  .num::before{counter-increment:case;content:counter(case,decimal-leading-zero)}
+  .case h3{margin-top:10px}
+  .tagline{margin-top:12px;font-family:var(--serif);font-style:italic;
+    font-size:clamp(1.05rem,1.8vw,1.3rem);color:var(--dim);line-height:1.4}
+  .kind{margin-top:18px;font-size:.73rem;letter-spacing:.15em;text-transform:uppercase;
+    color:var(--faint)}
+  .facts{display:grid;gap:20px}
+  .fact .lbl{font-size:.66rem;letter-spacing:.21em;text-transform:uppercase;
+    color:var(--red-lift);margin-bottom:7px;font-weight:500}
+  .fact p{margin:0;color:var(--dim);font-size:.95rem;line-height:1.62}
+  .fact p strong{color:var(--paper);font-weight:500}
+
+  figure{margin:0}
+  .shot{display:block;border:1px solid var(--rule);background:#000;overflow:hidden;
+    transition:border-color .25s}
+  .shot:hover{border-color:var(--red)}
+  .cap{margin-top:9px;font-size:.72rem;letter-spacing:.07em;color:var(--faint)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.8vw,20px);
+    margin-top:clamp(20px,3vw,32px)}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.8vw,20px);
+    margin-top:clamp(20px,3vw,32px)}
+  @media(max-width:700px){.grid3{grid-template-columns:1fr 1fr}}
+  @media(max-width:460px){.grid2,.grid3{grid-template-columns:1fr}}
+  .hero-shot{margin-top:clamp(24px,3.5vw,38px)}
+
+  /* ---------- shift ---------- */
+  .shift{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.8vw,20px);
+    margin-top:clamp(24px,3.5vw,38px)}
+  @media(max-width:620px){.shift{grid-template-columns:1fr}}
+  .shift-col{border:1px solid var(--rule);padding:clamp(20px,2.8vw,30px);background:var(--ink-2)}
+  .shift-col.now{border-color:var(--red);
+    background:linear-gradient(180deg,rgba(200,16,46,.1),transparent)}
+  .shift-lbl{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);
+    font-weight:500}
+  .shift-col.now .shift-lbl{color:var(--red-lift)}
+  .shift-items{font-family:var(--serif);font-size:clamp(1.05rem,1.9vw,1.3rem);
+    margin:14px 0 12px;line-height:1.3}
+  .shift-col p{margin:0;color:var(--dim);font-size:.92rem;line-height:1.6}
+
+  /* ---------- in progress ---------- */
+  .wip{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:clamp(14px,2vw,22px)}
+  .wip-card{border:1px dashed #44343A;padding:clamp(20px,2.6vw,28px);
+    background:rgba(200,16,46,.04);transition:border-color .25s,background .25s}
+  .wip-card:hover{border-color:var(--red);background:rgba(200,16,46,.08)}
+  .wip-tag{display:inline-flex;align-items:center;gap:7px;font-size:.63rem;
+    letter-spacing:.2em;text-transform:uppercase;color:var(--red-lift);font-weight:500}
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--red-lift);
+    animation:pulse 2.1s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  @media(prefers-reduced-motion:reduce){.dot{animation:none}}
+  .wip-card h4{margin:14px 0 9px;font-family:var(--serif);font-weight:400;
+    font-size:clamp(1.1rem,1.9vw,1.32rem);line-height:1.2}
+  .wip-card p{margin:0;color:var(--dim);font-size:.92rem;line-height:1.6}
+
+  /* ---------- pull quote ---------- */
+  .pull{margin:clamp(28px,4vw,46px) 0;padding:clamp(22px,3.4vw,38px);
+    border-left:2px solid var(--red);background:var(--ink-2)}
+  .pull p{font-family:var(--serif);font-size:clamp(1.1rem,2vw,1.42rem);line-height:1.46;
+    color:var(--paper);margin:0;font-weight:300}
+  .pull .src{margin-top:14px;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;
+    color:var(--faint)}
+
+  /* ---------- statement ---------- */
+  .statement{background:var(--red);color:#fff;padding-block:clamp(54px,8vw,110px)}
+  .statement .big{font-family:var(--impact);text-transform:uppercase;
+    font-size:clamp(2.1rem,7.4vw,5.4rem);line-height:.94;letter-spacing:-.005em}
+  .statement .big em{font-family:var(--serif);font-style:italic;text-transform:none;
+    font-weight:300;color:#140406}
+  .statement .by{margin-top:26px;font-size:.73rem;letter-spacing:.2em;text-transform:uppercase;
+    color:rgba(255,255,255,.95)}
+
+  /* ---------- samples ---------- */
+  .samples{display:grid;gap:clamp(16px,2.4vw,24px)}
+  .sample{border:1px solid var(--rule);padding:clamp(22px,3.2vw,34px);background:var(--ink-2);
+    transition:border-color .25s}
+  .sample:hover{border-color:#3C3C42}
+  .sample .src{font-size:.67rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--red-lift);margin-bottom:14px;font-weight:500}
+  .sample .body{font-family:var(--serif);font-size:clamp(1.02rem,1.7vw,1.22rem);
+    line-height:1.56;font-weight:300}
+  .sample .body span{display:block}
+  .sample .body .hi{color:var(--red-lift);font-style:italic}
+
+  /* ---------- capabilities ---------- */
+  .caps{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(14px,2vw,22px);
+    counter-reset:cap}
+  .cap-card{grid-column:span 2}
+  /* only balance the trailing row when there are exactly five cards */
+  .cap-card:nth-child(4):nth-last-child(2),
+  .cap-card:nth-child(5):nth-last-child(1){grid-column:span 3}
+  @media(max-width:900px){
+    .caps{grid-template-columns:repeat(2,1fr)}
+    .cap-card,
+    .cap-card:nth-child(4):nth-last-child(2),
+    .cap-card:nth-child(5):nth-last-child(1){grid-column:auto}
+    .cap-card:last-child:nth-child(odd){grid-column:span 2}
+  }
+  @media(max-width:560px){
+    .caps{grid-template-columns:1fr}
+    .cap-card,
+    .cap-card:last-child:nth-child(odd),
+    .cap-card:nth-child(4):nth-last-child(2),
+    .cap-card:nth-child(5):nth-last-child(1){grid-column:auto}
+  }
+  .cap-card{border:1px solid var(--rule);padding:clamp(20px,2.6vw,28px);background:var(--ink-2);
+    transition:border-color .25s,background .25s}
+  .cap-card:hover{border-color:var(--red);background:var(--ink-3)}
+  .cap-card .n{font-family:var(--impact);font-size:1.15rem;color:transparent;
+    -webkit-text-stroke:1px var(--red);text-stroke:1px var(--red)}
+  .cap-card .n::before{counter-increment:cap;content:counter(cap,decimal-leading-zero)}
+  .cap-card h4{margin:10px 0 16px;font-family:var(--impact);font-weight:400;
+    font-size:clamp(1.05rem,1.8vw,1.28rem);text-transform:uppercase;letter-spacing:.03em;
+    line-height:1.1}
+  .chips{display:flex;flex-wrap:wrap;gap:7px}
+  .chips span{border:1px solid var(--rule);padding:5px 11px;font-size:.73rem;
+    letter-spacing:.04em;color:var(--dim);transition:color .2s,border-color .2s}
+  .cap-card:hover .chips span{border-color:#3C3C42;color:var(--paper)}
+
+  /* ---------- process ---------- */
+  .two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);
+    gap:clamp(26px,5vw,70px);align-items:start}
+  @media(max-width:780px){.two{grid-template-columns:1fr;gap:28px}}
+  .steps{display:grid;gap:18px;counter-reset:s}
+  .step{display:flex;gap:16px;align-items:flex-start}
+  .step::before{counter-increment:s;content:counter(s,decimal-leading-zero);
+    font-family:var(--impact);font-size:.95rem;color:var(--red);flex:none;padding-top:3px}
+  .step p{margin:0;color:var(--dim);font-size:.95rem}
+  .step p b{color:var(--paper);font-weight:500}
+
+  /* ---------- experience ---------- */
+  .job{padding-block:26px;border-top:1px solid var(--rule)}
+  .job:first-child{border-top:0;padding-top:0}
+  .job-head{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;
+    justify-content:space-between;margin-bottom:12px}
+  .job-head .t{font-family:var(--serif);font-size:1.2rem}
+  .job-head .d{font-size:.74rem;letter-spacing:.1em;color:var(--faint);text-transform:uppercase;
+    white-space:nowrap}
+  .job .org{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red-lift);
+    margin-bottom:12px;font-weight:500}
+  .job ul{margin:0;padding-left:1.05em;color:var(--dim);font-size:.94rem}
+  .job li{margin-bottom:7px} .job li::marker{color:var(--red)}
+  .sectors{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+  .sectors span{border:1px solid var(--rule);padding:5px 12px;font-size:.71rem;
+    letter-spacing:.11em;text-transform:uppercase;color:var(--dim)}
+
+  /* ---------- footer ---------- */
+  footer{padding-block:0 48px}
+  footer .wrap{border-top:1px solid var(--rule);padding-top:clamp(46px,6vw,76px)}
+  footer h2{margin-bottom:20px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px 30px;font-size:1.02rem;margin-top:24px}
+  .cta a{color:var(--paper);text-decoration:none;border-bottom:1px solid var(--red);
+    padding-bottom:3px;transition:color .2s}
+  .cta a:hover{color:var(--red-lift)}
+  .colophon{margin-top:42px;font-size:.72rem;color:var(--faint);letter-spacing:.04em}
+</style>
+<script>
+(function(){var t='dark';try{var v=localStorage.getItem('pai-theme');if(v==='light'||v==='dark')t=v;}catch(e){}
+document.documentElement.setAttribute('data-theme',t);})();
+</script>
+</head>
+<body>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="nm">Preety Asha Induar</div>
+    <div class="right">
+      <nav>
+        <a href="#work">Work</a><a href="#progress">In progress</a><a href="#writing">Writing</a><a href="#what">What I do</a>
+        <a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-btn" id="menubtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
+        <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/></svg>
+      </button>
+      <button class="tt" id="theme" type="button" aria-pressed="false" aria-label="Switch to light theme" title="Switch theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 1 1 9.4 3.5a6.9 6.9 0 0 0 11.1 11.1Z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="menu">
+    <div class="wrap">
+      <nav>
+        <a href="#work">Work</a><a href="#progress">In progress</a><a href="#writing">Writing</a>
+        <a href="#what">What I do</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<header class="hero wrap">
+  <h1 class="rv">Story<span class="l2">teller</span></h1>
+  <div class="poetic rv d1">with a <b>hint of poetry</b>.</div>
+  <p class="sub rv d2">A little observation and a little imagination does the thing. I develop
+    concepts, creative territories, event identities, audience engagement ideas, scripts and
+    narratives.</p>
+  <div class="meta rv d3">
+    <a href="mailto:induarpreetyasha@gmail.com">induarpreetyasha@gmail.com</a>
+    <a href="https://www.linkedin.com/in/preetyasha/" target="_blank" rel="noopener">LinkedIn</a>
+    <span>Bengaluru, India</span>
+  </div>
+</header>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <span>Storytelling</span><i>✦</i><span class="o">Creative Thinking</span><i>✦</i><span>Research &amp; Strategy</span><i>✦</i><span class="o">Content Craft</span><i>✦</i><span>Audience Connection</span><i>✦</i><span class="o">Cinematic Storytelling</span><i>✦</i>
+    <span>Storytelling</span><i>✦</i><span class="o">Creative Thinking</span><i>✦</i><span>Research &amp; Strategy</span><i>✦</i><span class="o">Content Craft</span><i>✦</i><span>Audience Connection</span><i>✦</i><span class="o">Cinematic Storytelling</span><i>✦</i>
+  </div>
+</div>
+
+<main>
+
+<section id="work" class="wrap cases">
+  <div class="sechead rv"><h2>Concepts</h2><div class="eyebrow dim">Self-initiated</div></div>
+
+  <!-- ====================================================================
+       TO ADD A CONCEPT: copy the <article class="case"> block below, paste
+       it after the last one, and swap the text and image paths. The 01 / 02
+       numbering is generated by CSS — do not type numbers, they renumber
+       themselves. Image grids take any number of <figure> items; .grid2 is
+       two across, .grid3 is three. Drop new images into assets/ at ~1200px
+       wide. Keep class="rv" on anything that should fade in on scroll, and
+       class="shot zoom" on image links so they get the scroll zoom.
+       ==================================================================== -->
+  <article class="case">
+    <div class="case-top">
+      <div class="rv">
+        <div class="num"></div>
+        <h3>One Bharat Saree Walkathon</h3>
+        <div class="tagline">“Draped in legacy. Walking into tomorrow.”</div>
+        <div class="kind">Self-initiated concept · Event IP, naming &amp; narrative · 2026</div>
+      </div>
+      <div class="facts rv d1">
+        <div class="fact">
+          <div class="lbl">The brief, questioned</div>
+          <p>A nationwide saree walkathon. The real question wasn’t how to run it — it was what
+            we were communicating, and to whom. The answer reframed it from a branded walk with
+            a finish line into a celebration of the hands that weave.</p>
+        </div>
+        <div class="fact">
+          <div class="lbl">The idea</div>
+          <p><strong>Chitrambara</strong> — <em>chitra</em>, many-coloured, plus <em>ambara</em>,
+            garment: she who is clad in many colours. One name that holds every regional drape
+            in the country without ranking them, and gives the property an identity it can reuse
+            year after year.</p>
+        </div>
+        <div class="fact">
+          <div class="lbl">What I wrote</div>
+          <p>The name and its rationale, both taglines, the event narrative and positioning, the
+            pre-event build-up, the journey map from registration to finale, the mascot and its
+            character, and the copy across invites, photo ops, giveaways and the closing act.</p>
+        </div>
+      </div>
+    </div>
+
+    <figure class="hero-shot rv">
+      <a class="shot zoom" href="assets/theme-chitrambara.jpg" target="_blank" rel="noopener"><img src="assets/theme-chitrambara.jpg" alt="Theme slide: Chitrambara, draped in legacy, walking into tomorrow" loading="lazy"></a>
+      <figcaption class="cap">The theme — naming and its meaning</figcaption>
+    </figure>
+
+    <div class="pull rv">
+      <p>A line of dhol drummers meets every walker at the gate, and the beat rolls out ahead of
+        her like a red carpet. Pallus lift. Shoulders sway. Strangers start clapping in time.
+        Nobody has to be told the walk has begun, because they can already feel it in their feet.</p>
+      <div class="src">Flag-off — experience copy</div>
+    </div>
+
+    <div class="grid2">
+      <figure class="rv">
+        <a class="shot zoom" href="assets/walk-hers-yours-ours.jpg" target="_blank" rel="noopener"><img src="assets/walk-hers-yours-ours.jpg" alt="Slide: Whose story is it? Hers. Yours. Ours." loading="lazy"></a>
+        <figcaption class="cap">Positioning the walk as celebration, not race</figcaption>
+      </figure>
+      <figure class="rv d1">
+        <a class="shot zoom" href="assets/walk-taglines.jpg" target="_blank" rel="noopener"><img src="assets/walk-taglines.jpg" alt="Slide: taglines, Her Legacy Her Stride and Dhaage Se Dhadkan Tak" loading="lazy"></a>
+        <figcaption class="cap">Taglines, English and Hindi</figcaption>
+      </figure>
+    </div>
+
+    <div class="grid3">
+      <figure class="rv"><a class="shot zoom" href="assets/walk-journey.jpg" target="_blank" rel="noopener"><img src="assets/walk-journey.jpg" alt="Slide: event journey map" loading="lazy"></a><figcaption class="cap">Journey map</figcaption></figure>
+      <figure class="rv d1"><a class="shot zoom" href="assets/walk-mayuri.jpg" target="_blank" rel="noopener"><img src="assets/walk-mayuri.jpg" alt="Slide: Mayuri the peacock mascot" loading="lazy"></a><figcaption class="cap">Mascot — Mayuri</figcaption></figure>
+      <figure class="rv d2"><a class="shot zoom" href="assets/walk-finale.jpg" target="_blank" rel="noopener"><img src="assets/walk-finale.jpg" alt="Slide: finale, the Pallu Wave" loading="lazy"></a><figcaption class="cap">Finale — the Pallu Wave</figcaption></figure>
+      <figure class="rv"><a class="shot zoom" href="assets/walk-moodboard.jpg" target="_blank" rel="noopener"><img src="assets/walk-moodboard.jpg" alt="Slide: moodboard, décor direction" loading="lazy"></a><figcaption class="cap">Moodboard — décor direction</figcaption></figure>
+      <figure class="rv d1"><a class="shot zoom" href="assets/walk-dhol.jpg" target="_blank" rel="noopener"><img src="assets/walk-dhol.jpg" alt="Slide: dhol flag-off" loading="lazy"></a><figcaption class="cap">Dhol flag-off</figcaption></figure>
+      <figure class="rv d2"><a class="shot zoom" href="assets/walk-giveaway.jpg" target="_blank" rel="noopener"><img src="assets/walk-giveaway.jpg" alt="Slide: giveaway ideation" loading="lazy"></a><figcaption class="cap">Giveaway ideation</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="case-top">
+      <div class="rv">
+        <div class="num"></div>
+        <h3>Reimagining Street Origins</h3>
+        <div class="tagline">From global streets to youth tribes</div>
+        <div class="kind">Unsolicited concept · Brand strategy &amp; positioning · 2026</div>
+      </div>
+      <div class="facts rv d1">
+        <div class="fact">
+          <div class="lbl">The problem</div>
+          <p>A fragrance line built on cities — Mumbai, Hawaii, Vegas, Bangkok — was selling
+            places a buyer may never have been to. The street-culture promise on the bottle
+            wasn’t showing up anywhere in the product’s identity.</p>
+        </div>
+        <div class="fact">
+          <div class="lbl">The shift</div>
+          <p>Keep the theme, change the unit of identity: from <strong>place</strong> to
+            <strong>tribe</strong>. The scent stops being Mumbai and starts being for ravers,
+            fashion tribes, athletes — the cultures that actually live on a street rather than
+            the map it sits on.</p>
+        </div>
+        <div class="fact">
+          <div class="lbl">Why it works</div>
+          <p>A buyer choosing between cities is guessing which one is meant for her. A buyer
+            choosing a tribe is recognising herself — a far shorter path to a purchase that feels
+            personal, and a far stronger hook for the Gen Z and millennial audience the line is
+            written for.</p>
+        </div>
+      </div>
+    </div>
+    <figure class="hero-shot rv">
+      <a class="plate" href="assets/street-range.jpg" target="_blank" rel="noopener"><img src="assets/street-range.jpg" alt="Street Origins perfume range: bottles and boxes named mumbai me, hawaii beau, it's vegas baby and bangkok guilt" loading="lazy"></a>
+      <figcaption class="cap">The current range — the scent is a city. Product photography by
+        Street Origins; the reimagining below is mine.</figcaption>
+    </figure>
+
+    <div class="shift">
+      <div class="shift-col rv">
+        <div class="shift-lbl">Before · place identity</div>
+        <div class="shift-items">Mumbai · Hawaii · Vegas · Bangkok</div>
+        <p>A city she may never have visited, asking her to guess which one is meant for her.</p>
+      </div>
+      <div class="shift-col now rv d1">
+        <div class="shift-lbl">After · tribe identity</div>
+        <div class="shift-items">Ravers · Fashion tribes · Athletes</div>
+        <p>A culture she already belongs to, asking her only to recognise herself.</p>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section id="progress" class="wrap">
+  <div class="sechead rv"><h2>In progress</h2><div class="eyebrow dim">Current</div></div>
+  <p class="lede rv muted" style="max-width:56ch;margin-bottom:clamp(30px,4vw,48px)">Work currently in development.</p>
+  <div class="wip">
+    <div class="wip-card rv">
+      <span class="wip-tag"><i class="dot"></i>In progress</span>
+      <h4>Annual Employee &amp; Family Engagement IP</h4>
+      <p>Conceptualising an annual event IP for employees and their children, built around a distinctive name, creative territory and engaging experiences that introduce the company’s identity through fun, interactive activities.</p>
+    </div>
+    <div class="wip-card rv d1">
+      <span class="wip-tag"><i class="dot"></i>In progress</span>
+      <h4>Social Media Brand Presence</h4>
+      <p>Building a brand’s social media presence through creative copywriting, attention-grabbing hooks and strategically structured carousels designed to communicate brand messaging, capture audience interest and encourage engagement.</p>
+    </div>
+    <div class="wip-card rv d2">
+      <span class="wip-tag"><i class="dot"></i>In progress</span>
+      <h4>Beverage Brand Launch &amp; Experiential IP</h4>
+      <p>Conceptualising a beverage brand launch through a distinctive event IP, combining brand storytelling, creative positioning and immersive audience experiences to introduce the product and build a memorable brand connection.</p>
+    </div>
+  </div>
+</section>
+
+<section class="statement">
+  <div class="wrap rv">
+    <div class="big">All stories are<br>breathtaking.<br><em>They only need a good presentation.</em></div>
+    <div class="by">Preety Asha Induar</div>
+  </div>
+</section>
+
+<section id="writing" class="wrap">
+  <div class="sechead rv"><h2>Writing</h2><div class="eyebrow dim">Lines &amp; narrative</div></div>
+  <div class="samples">
+    <div class="sample rv">
+      <div class="src">Opening narrative — One Bharat Saree Walkathon</div>
+      <div class="body">
+        <span>Long before it was a garment, it was a belief.</span>
+        <span>In Indian homes the saree has been held in reverence, worn with pride, a thread
+          that ties a woman to her roots, her values and her people.</span>
+        <span class="hi">Behind every saree is a hand.</span>
+        <span>A hand that spends weeks at a loom to give one length of cloth its colour, its
+          motif, its meaning. India’s weavers do not simply make sarees. They make heritage that
+          can be worn.</span>
+      </div>
+    </div>
+    <div class="sample rv">
+      <div class="src">Positioning line</div>
+      <div class="body">
+        <span>Nivi beside Nauvari. Banarasi beside Bandhani. <span class="hi" style="display:inline">Different drapes, one India.</span></span>
+        <span>This isn’t a race. It’s a celebration. A walk to connect, to move, and to meet
+          stories different from our own.</span>
+      </div>
+    </div>
+    <div class="sample rv">
+      <div class="src">Rationale — closing</div>
+      <div class="body">
+        <span>Today, she steps forward in her own colours, her own drape, her own story. Beside
+          her walk women from every corner of India, each carrying a different legacy, yet bound
+          by something greater than themselves.</span>
+        <span>And as they walk together, they remind the world that heritage is not just what we
+          inherit. It is what we choose to carry forward.</span>
+        <span class="hi">Her Legacy. Her Stride.</span>
+      </div>
+    </div>
+    <div class="sample rv">
+      <div class="src">Finale — the Pallu Wave</div>
+      <div class="body">
+        <span>Thousands of pallus rise together, turning the crowd into one wave of colour.</span>
+        <span>Thousands of voices join in one song, as the whole crowd becomes the choir.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="what" class="wrap">
+  <div class="sechead rv"><h2>What I do</h2><div class="eyebrow dim">Craft</div></div>
+  <div class="caps">
+    <div class="cap-card rv">
+      <div class="n"></div><h4>Storytelling</h4>
+      <div class="chips"><span>Narrative Building</span><span>Story Arcs</span><span>Cinematic Storytelling</span><span>Emotional Connection</span><span>Powerful Hooks</span></div>
+    </div>
+    <div class="cap-card rv d1">
+      <div class="n"></div><h4>Creative Thinking</h4>
+      <div class="chips"><span>Concept Development</span><span>Creative Territories</span><span>Original Ideas</span><span>Visual Imagination</span><span>Creative Direction</span></div>
+    </div>
+    <div class="cap-card rv d2">
+      <div class="n"></div><h4>Research &amp; Strategy</h4>
+      <div class="chips"><span>Audience Insights</span><span>Brand Positioning</span><span>Cultural Research</span><span>Competitive Research</span><span>Strategic Thinking</span></div>
+    </div>
+    <div class="cap-card rv">
+      <div class="n"></div><h4>Content Craft</h4>
+      <div class="chips"><span>Copywriting</span><span>Scriptwriting</span><span>Brand Voice</span><span>Content Architecture</span><span>Content Strategy</span></div>
+    </div>
+    <div class="cap-card rv d1">
+      <div class="n"></div><h4>Audience Connection</h4>
+      <div class="chips"><span>Audience Engagement</span><span>Emotional Resonance</span><span>Experience Design</span><span>Brand Communication</span><span>Memorability</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="sechead rv"><h2>How I work</h2><div class="eyebrow dim">In my own words</div></div>
+  <div class="two">
+    <div class="rv">
+      <p class="lede">Good content starts with good observation, carried by good research and a
+        lot more imagination. And a hint of fun can go into any kind of content to make it
+        absolute cinema.</p>
+      <p class="muted">I’m a storyteller with a hint of poetry. A little observation and a little
+        imagination does the thing — concepts, creative territories, event identities, audience
+        engagement ideas, scripts and narratives.</p>
+    </div>
+    <div class="steps rv d1">
+      <div class="step"><p><b>Question the brief itself.</b> What are we communicating, why are
+        we communicating it, and who are we communicating it to?</p></div>
+      <div class="step"><p><b>Research the audience.</b> Always the second step, and the one
+        that decides whether the idea lands or just sounds good in the room.</p></div>
+      <div class="step"><p><b>Research the competition on the same platform.</b> That’s what
+        gives you the strong hand.</p></div>
+      <div class="step"><p><b>Then imagine.</b> The observation and the research are what make
+        the imagination worth trusting.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="wrap">
+  <div class="sechead rv"><h2>Experience</h2><div class="eyebrow dim">2021 — 2026</div></div>
+
+  <div class="job rv">
+    <div class="job-head"><div class="t">Content Executive</div>
+      <div class="d">Apr — Sep 2026 · Bengaluru</div></div>
+    <div class="org">Hammerhead Global · Experiential marketing</div>
+    <ul>
+      <li>Developed event names and contributed to logo ideation, creating identities retained as reusable brand assets.</li>
+      <li>Built named creative territories from client briefs — defining the theme, supporting content and engagement copy for each.</li>
+      <li>Wrote event communication narratives and pre-event teaser sequences, with invitations, mailers and social copy to drive participation ahead of event day.</li>
+      <li>Scripted emcee and show-flow copy for live events, and cued hosts and performers from backstage.</li>
+      <li>Wrote concept notes and supporting copy for client pitches and presentations.</li>
+      <li>Proofread and finalised copy for signage, stage backdrops and printed collateral, working with design and production teams through client revisions.</li>
+    </ul>
+    <div class="sectors"><span>Financial services</span><span>E-commerce</span><span>Engineering</span><span>Technology</span></div>
+  </div>
+
+  <div class="job rv">
+    <div class="job-head"><div class="t">Drama Production &amp; Co-curricular Programming</div>
+      <div class="d">Dec 2025 — Mar 2026 · Bengaluru</div></div>
+    <div class="org">VIBGYOR High</div>
+    <ul>
+      <li>Adapted an English novel into a stage script and co-directed the production — narrative structure, scene shaping and dialogue, through to performance.</li>
+      <li>Designed co-curricular language and linguistics programming, writing the session formats and supporting material.</li>
+    </ul>
+  </div>
+
+  <div class="job rv">
+    <div class="job-head"><div class="t">Editorial &amp; programme coordination</div>
+      <div class="d">2021 — 2025 · Assam</div></div>
+    <div class="org">Bolosing Memorial School · Morning Star School</div>
+    <ul>
+      <li>Scripted and edited daily assembly programming written for the spoken voice — owning clarity, pacing and delivery.</li>
+      <li>Led content publishing for the student magazine and wall publications on a recurring editorial cycle, editing and proofreading to publication standard.</li>
+    </ul>
+    <div class="sectors"><span>M.A. English Literature, Tezpur University</span><span>English · Hindi · Assamese</span></div>
+  </div>
+</section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap rv">
+    <h2>Let’s make it<br>absolute cinema</h2>
+    <p class="muted" style="max-width:50ch">Bengaluru. Open to content, concept and brand
+      communication work — and to any brief worth questioning.</p>
+    <div class="cta">
+      <a href="mailto:induarpreetyasha@gmail.com">induarpreetyasha@gmail.com</a>
+      <a href="https://www.linkedin.com/in/preetyasha/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="colophon">Concepts shown are self-initiated. Agency work is described by
+      sector; client names withheld.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme');
+  function apply(t){
+    root.setAttribute('data-theme',t);
+    btn.setAttribute('aria-pressed', t==='light' ? 'true':'false');
+    btn.setAttribute('aria-label', t==='light' ? 'Switch to dark theme':'Switch to light theme');
+    try{ localStorage.setItem('pai-theme',t); }catch(e){}
+  }
+  apply(root.getAttribute('data-theme')==='light' ? 'light':'dark');
+  btn.addEventListener('click',function(){
+    apply(root.getAttribute('data-theme')==='light' ? 'dark':'light');
+  });
+
+  /* mobile menu */
+  var mb=document.getElementById('menubtn'), panel=document.getElementById('menu');
+  function setMenu(open){
+    panel.classList.toggle('open', open);
+    mb.setAttribute('aria-expanded', open ? 'true':'false');
+    mb.setAttribute('aria-label', open ? 'Close menu':'Open menu');
+  }
+  mb.addEventListener('click', function(e){
+    e.stopPropagation();
+    setMenu(mb.getAttribute('aria-expanded')!=='true');
+  });
+  panel.addEventListener('click', function(e){ if(e.target.tagName==='A') setMenu(false); });
+  document.addEventListener('click', function(e){
+    if(panel.classList.contains('open') && !panel.contains(e.target) && e.target!==mb) setMenu(false);
+  });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') setMenu(false); });
+  /* if the viewport grows past the breakpoint, drop the panel */
+  if (window.matchMedia) {
+    var mq = window.matchMedia('(min-width:781px)');
+    (mq.addEventListener ? mq.addEventListener.bind(mq,'change') : mq.addListener.bind(mq))(function(){ setMenu(false); });
+  }
+})();
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) return;
+
+  /* reveal on enter */
+  var rv = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin:'0px 0px -8% 0px', threshold:0.08 });
+    rv.forEach(function(el){ io.observe(el); });
+  } else {
+    rv.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* scroll-linked zoom, only on images currently in view */
+  var zooms = [].slice.call(document.querySelectorAll('.zoom img'));
+  var live = new Set();
+  if ('IntersectionObserver' in window) {
+    var zio = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if (e.isIntersecting) { live.add(e.target); }
+        else { live.delete(e.target); e.target.style.transform = 'scale(1)'; }
+      });
+      if (live.size) schedule();
+    }, { rootMargin:'120px 0px' });
+    zooms.forEach(function(img){ zio.observe(img); });
+  } else {
+    zooms.forEach(function(i){ live.add(i); });
+  }
+
+  var queued = false;
+  function schedule(){ if(!queued){ queued = true; requestAnimationFrame(tick); } }
+  function tick(){
+    queued = false;
+    var vh = window.innerHeight;
+    live.forEach(function(img){
+      var r = img.getBoundingClientRect();
+      /* d: 0 when the image is centred in the viewport, 1 as it enters or leaves.
+         Scale is 1 at centre, so the slide is never cropped while it is being read. */
+      var d = Math.abs((r.top + r.height / 2) - vh / 2) / (vh / 2 + r.height / 2);
+      d = d < 0 ? 0 : d > 1 ? 1 : d;
+      img.style.transform = 'scale(' + (1 + 0.09 * d).toFixed(4) + ')';
+    });
+  }
+  window.addEventListener('scroll', schedule, { passive:true });
+  window.addEventListener('resize', schedule, { passive:true });
+  schedule();
+})();
+</script>
+</body>
+</html>
